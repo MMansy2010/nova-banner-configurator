@@ -1,0 +1,7 @@
+# Prevent PHP startup/runtime warnings from corrupting JSON API responses
+<IfModule mod_php.c>
+    php_flag display_errors off
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag display_errors off
+</IfModule>
